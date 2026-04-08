@@ -1,0 +1,16 @@
+export const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8080/api/v1';
+
+export enum Role {
+  SUPER_ADMIN = 'SUPER_ADMIN',
+  ADMIN = 'ADMIN',
+  TEACHER = 'TEACHER',
+  STUDENT = 'STUDENT',
+}
+
+export const ERROR_CODES = {
+  VALIDATION_ERROR: 'ERR_VAL_001',
+  UNAUTHORIZED: 'ERR_AUTH_001',
+  FORBIDDEN: 'ERR_AUTH_002',
+  NOT_FOUND: 'ERR_GEN_001',
+  INTERNAL_SERVER_ERROR: 'ERR_GEN_002',
+};
